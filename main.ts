@@ -29,6 +29,8 @@ if (
   !LINE.includes('still in memory') ||
   !LINE.endsWith('.') ||
   sentences.length !== 1 ||
+  LINE !== LINE.trim() ||
+  LINE.includes('  ') ||
   LINE.includes('\n')
 ) {
   console.error(
